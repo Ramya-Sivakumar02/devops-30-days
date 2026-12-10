@@ -30,3 +30,11 @@ awk '{print $1}' /tmp/access.log | sort | uniq -c | sort -nr | head -5
 
 eof
 
+
+## 6. "Connection refused" vs "timeout": what's the difference?
+* **Connection refused:** The request reached the target host/port, and the OS actively rejected it because no service is listening there (for example, `nginx` is stopped).
+* **Timeout:** No response came back within the wait window—usually caused by a firewall, AWS Security Group, Network ACL, or routing issue dropping traffic, or the host being unreachable.
+
+## 6. "Connection refused" vs "timeout": what's the difference?
+* **Connection refused:** The request reached the target host/port, and the OS actively rejected it because no service is listening there (for example, `nginx` is stopped).
+* **Timeout:** No response came back within the wait window—usually caused by a firewall, AWS Security Group, Network ACL, or routing issue dropping traffic, or the host being unreachable.
